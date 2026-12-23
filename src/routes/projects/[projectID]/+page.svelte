@@ -11,10 +11,13 @@
 	const project = projectList.filter((x) => x.projectID == projectID)[0];
 	const TechStack = mapping(project.tags);
 
-	const mdFiles = import.meta.glob(`$lib/data/markdown/*.md`, { eager: true, query: '?raw' });
-	const description = Object.entries(mdFiles).filter((x) =>
-		x[0].includes(project.description)
-	)[0][1].default;
+	const mdFiles = import.meta.glob<string>(`$lib/data/markdown/*.md`, {
+		eager: true,
+		query: '?raw',
+		import: 'default'
+	});
+	const description =
+		Object.entries(mdFiles).find(([path]) => path.includes(project.description))?.[1] ?? '';
 </script>
 
 <svelte:head>
