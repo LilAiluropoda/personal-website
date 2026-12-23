@@ -20,7 +20,7 @@ While this strategy would be impractical in real markets due to transaction cost
 
 ## Tech Used
 
-We maintained **Python** as our primary tech stack. For visualization, we used ***Matplotlib** for static plots and created interactive charts with **Streamlit**.
+We maintained **Python** as our primary tech stack. For visualization, we used **\*Matplotlib** for static plots and created interactive charts with **Streamlit**.
 
 A notable improvement from our first project was addressing two key pain points: file management and collaboration. The first project involved cumbersome CSV I/O operations and difficult-to-track data transformations. Collaboration also proved challenging with frequent git conflicts and code review difficulties.
 

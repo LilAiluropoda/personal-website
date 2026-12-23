@@ -7,7 +7,7 @@
 
 # Description
 
-This is a group project for SEEM2460, which I worked with Colin Lo and Felix Lam. The project spanned 1 week and aimed to mitigate the ambiguous pricing problem in the US used vehicle market with various parametric and non-parametric techniques.
+This is a group project for SEEM2460, which I worked on with Colin and Felix. The project spanned 1 week and aimed to mitigate the ambiguous pricing problem in the US used vehicle market with various parametric and non-parametric techniques.
 <br><br>
 For full report, please visit https://drive.google.com/file/d/1o0faQJk3GvoBgkszIhUID10yDv16Hu8X/view?usp=sharing.
 

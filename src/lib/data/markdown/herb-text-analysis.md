@@ -4,7 +4,7 @@ Look at these data!
 
 # Description
 
-This is a group side project for CUHK University Library. I collaborated with Nick Wu and Juno Yau to create a data visualization website for different scholars to study the relationship of different ingredients in ancient Chinese medicine recipes. The relationship was displayed in interactive cluster graphs, with coloring representing the nature of the ingredients (whether it is "warm" or "cold").
+This is a group side project for CUHK University Library. I collaborated with Nick and Juno to create a data visualization website for different scholars to study the relationship of different ingredients in ancient Chinese medicine recipes. The relationship was displayed in interactive cluster graphs, with coloring representing the nature of the ingredients (whether it is "warm" or "cold").
 
 ## Tech Used
 

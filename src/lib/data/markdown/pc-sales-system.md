@@ -1,10 +1,10 @@
 # Personal Thoughts
 
-I was too lazy, just copying these from Colin Lo's description.
+I was too lazy, just copying these from Colin's description.
 
 # Description
 
-This is a collaborative project undertaken by me, Colin Lo, and Jimmy Lau, aimed at creating a Sales System program that simulates real-life transactions.
+This is a collaborative project undertaken by me, Colin, and Jimmy, aimed at creating a Sales System program that simulates real-life transactions.
 <br><br>
 Our project began with designing the data schema for the sales system. Subsequently, we developed a sales system specifically tailored for a computer part store. This system effectively stores all relevant information pertaining to transactions, computer parts, and salespersons. Users can interactively inquire about various aspects of the system.
 <br><br>
