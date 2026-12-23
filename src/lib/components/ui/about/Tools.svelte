@@ -1,23 +1,20 @@
 <script lang="ts">
 	import { mapping } from '$lib/components/ui/common/IconMapper.svelte';
-	import TechStackItem from '$lib/components/ui/common/TechStackItem.svelte';
 
 	export let containerStyle: string;
 	export let containerTitleStyle: string;
 
-	const DEStack = mapping([
-		'Arch Linux', 
-		'Git', 
-		'Vim', 
-		'VS Code'
-	]);
+	const DEStack = mapping(['Arch Linux', 'Git', 'Vim', 'VS Code', 'IntelliJ IDEA']);
 	const WDStack = mapping([
-		'SvelteKit', 
-		'AngularJS', 
-		'NextJS', 
-		'Vite.js', 
-		'FastAPI', 
-		'AWS'
+		'SvelteKit',
+		'AngularJS',
+		'NextJS',
+		'FastAPI',
+		'PostgreSQL',
+		'ClickHouse',
+		'Tailwind CSS',
+		'AWS',
+		'Azure'
 	]);
 	const MLStack = mapping([
 		'PyTorch',
@@ -26,7 +23,8 @@
 		'Matplotlib',
 		'Selenium',
 		'LangChain',
-		'OpenAI SDK'
+		'OpenAI SDK',
+		'OpenMetadata'
 	]);
 </script>
 
@@ -66,7 +64,7 @@
 		</li>
 		<li>
 			<!-- Machine Learning -->
-			<span class="text-[1.25rem] text-[#8ec07c] font-bold"> {'Machine Learning'} </span>
+			<span class="text-[1.25rem] text-[#8ec07c] font-bold"> {'Data Science'} </span>
 			<ul>
 				{#each [...MLStack] as [key, value]}
 					<li class="flex flex-row justify-start items-center space-x-[0.625rem]">
