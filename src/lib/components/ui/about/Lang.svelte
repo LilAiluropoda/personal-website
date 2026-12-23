@@ -8,10 +8,12 @@
 	let langStack = mapping([
 		'Python',
 		'TypeScript',
+		'Scala',
+		'Java',
 		'VBA',
 		'Shell',
 		'Powershell',
-		'SQL',
+		'SQL'
 	]);
 </script>
 

@@ -10,7 +10,7 @@
 	<title>About Me | Steve Cheng</title>
 	<meta
 		name="description"
-		content="Learn about Steve Cheng — a Computer Science student at CUHK passionate about development, food, music, sceneries, and new knowledge."
+		content="Learn about Steve Cheng — a Computer Science graduate from CUHK passionate about development, food, music, sceneries, and new knowledge."
 	/>
 	<meta
 		name="keywords"
@@ -19,7 +19,7 @@
 	<meta property="og:title" content="About Me | Steve Cheng" />
 	<meta
 		property="og:description"
-		content="Learn about Steve Cheng — a Computer Science student at CUHK passionate about development, food, music, sceneries, and new knowledge."
+		content="Learn about Steve Cheng — a Computer Science graduate from CUHK passionate about development, food, music, sceneries, and new knowledge."
 	/>
 	<meta property="og:type" content="website" />
 	<meta property="og:image" content="/images/icon_light.png" />
@@ -27,7 +27,7 @@
 	<meta name="twitter:title" content="About Me | Steve Cheng" />
 	<meta
 		name="twitter:description"
-		content="Learn about Steve Cheng — a Computer Science student at CUHK passionate about development, food, music, sceneries, and new knowledge."
+		content="Learn about Steve Cheng — a Computer Science graduate from CUHK passionate about development, food, music, sceneries, and new knowledge."
 	/>
 </svelte:head>
 

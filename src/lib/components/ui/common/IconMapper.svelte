@@ -9,6 +9,7 @@
 			['TypeScript', 'TypeScript'],
 			['VBA', 'VBA'],
 			['Shell', 'Bash'],
+			['Scala', 'Scala'],
 			['Lua', 'Lua'],
 			['Powershell', 'Powershell'],
 			['SQL', 'SQL'],
@@ -20,6 +21,7 @@
 			['Git', 'Git'],
 			['Vim', 'Vim'],
 			['VS Code', 'VSCode'],
+			['IntelliJ IDEA', 'IntelliJ'],
 			// Web dev
 			['SvelteKit', 'Svelte'],
 			['AngularJS', 'AngularJS'],
@@ -27,7 +29,9 @@
 			['Vite.js', 'Vite'],
 			['Flask', 'Flask'],
 			['FastAPI', 'FastAPI'],
+			['ClickHouse', 'ClickHouse'],
 			['AWS', 'AWS'],
+			['Azure', 'Azure'],
 			['PostgreSQL', 'PostgresSQL'],
 			// ML
 			['PyTorch', 'PyTorch'],
@@ -40,6 +44,7 @@
 			// Finance
 			['Bloomberg Terminal', 'Meme'],
 			['Refinitiv', 'Meme'],
+			['OpenMetadata', 'Meme']
 		]);
 
 		let res = new Map();

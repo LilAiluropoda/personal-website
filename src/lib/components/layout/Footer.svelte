@@ -58,7 +58,7 @@
 			</div>
 		</a>
 		<!-- Mail -->
-		<a href="mailto:bcheng8798@gmail.com">
+		<a href="mailto:steve.yscheng@gmail.com">
 			<div class="flex justiitems-center w-[2.5rem]">
 				<svg
 					width="40"
@@ -87,6 +87,6 @@
 	</div>
 	<!-- Copyright -->
 	<div class="flex justify-center items-center w-full">
-		<span class="text-[1rem] text-[#a89984]"> © 2024 Steve Cheng. All rights reserved.</span>
+		<span class="text-[1rem] text-[#a89984]"> © 2026 Steve Cheng. All rights reserved.</span>
 	</div>
 </footer>

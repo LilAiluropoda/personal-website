@@ -20,7 +20,7 @@
 	<title>Experience | Steve Cheng</title>
 	<meta
 		name="description"
-		content="Steve Cheng's professional experience and work history — a Computer Science student at CUHK."
+		content="Steve Cheng's professional experience and work history — a Computer Science graduate from CUHK."
 	/>
 	<meta
 		name="keywords"
@@ -29,7 +29,7 @@
 	<meta property="og:title" content="Experience | Steve Cheng" />
 	<meta
 		property="og:description"
-		content="Steve Cheng's professional experience and work history — a Computer Science student at CUHK."
+		content="Steve Cheng's professional experience and work history — a Computer Science graduate from CUHK."
 	/>
 	<meta property="og:type" content="website" />
 	<meta property="og:image" content="/images/icon_light.png" />
@@ -37,7 +37,7 @@
 	<meta name="twitter:title" content="Experience | Steve Cheng" />
 	<meta
 		name="twitter:description"
-		content="Steve Cheng's professional experience and work history — a Computer Science student at CUHK."
+		content="Steve Cheng's professional experience and work history — a Computer Science graduate from CUHK."
 	/>
 </svelte:head>
 

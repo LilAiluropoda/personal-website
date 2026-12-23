@@ -1,5 +1,19 @@
 [
 	{
+		"projectID": "crypto-market-data-feed",
+		"projectName": "Crypto Market Data Feed",
+		"previewImage": "/images/projects/crypto-market-data-feed.jpg",
+		"tags": ["Python", "FastAPI", "ClickHouse", "OpenMetadata"],
+		"description": "crypto-market-data-feed.md"
+	},
+	{
+		"projectID": "structured-product-platform",
+		"projectName": "Structured Product Platform",
+		"previewImage": "/images/projects/structured-product-platform.jpg",
+		"tags": ["NextJS", "TypeScript", "PostgreSQL", "SQL", "Tailwind CSS"],
+		"description": "structured-product-platform.md"
+	},
+	{
 		"projectID": "personal-website",
 		"projectName": "Personal Website",
 		"previewImage": "/images/projects/personal-website.png",

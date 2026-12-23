@@ -19,6 +19,12 @@ module.exports = {
 		es2017: true,
 		node: true
 	},
+	rules: {
+		// Svelte 5 reports legacy syntax (old slot/prop/event directives) as
+		// compiler warnings; keep them visible in svelte-check without
+		// failing lint.
+		'svelte/valid-compile': ['error', { ignoreWarnings: true }]
+	},
 	overrides: [
 		{
 			files: ['*.svelte'],

@@ -30,8 +30,8 @@
 		<div class="w-full">
 			<!-- Description -->
 			<p class="text-[1.25rem] text-[#a89984]">
-				Hey there, great to have you on my page! <br /> <br /> I'm
-				<span class="text-[#8ec07c]">Steve</span>, a Computer Science student at CUHK who's all
+				Wubba Lubba Dub-Dub! Great to have you on my page! <br /> <br /> I'm
+				<span class="text-[#8ec07c]">Steve</span>, a Computer Science graduate from CUHK who's all
 				about that
 				<span class="text-[#8ec07c]"> awesome sense of progress</span>. <br /> I get thrilled by
 				things like

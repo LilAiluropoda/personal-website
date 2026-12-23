@@ -1,18 +1,18 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 
-	function animatePath(pathname, animation) {
-		let path;
-
+	function animatePath(pathname: string, animation: string) {
 		onMount(() => {
-			path = document.querySelector(pathname);
+			const path = document.querySelector<SVGPathElement>(pathname);
+			if (!path) return;
+
 			const length = path.getTotalLength();
 
 			// Set Stroke Color
 			path.style.stroke = '#d65d0e';
 
 			// Clear any previous transition
-			path.style.transition = path.style.WebkitTransition = 'none';
+			path.style.transition = 'none';
 
 			// Set up the starting positions
 			path.style.strokeDasharray = `${length} ${length}`;
@@ -22,7 +22,7 @@
 			path.getBoundingClientRect();
 
 			// Define our transition
-			path.style.transition = path.style.WebkitTransition = animation;
+			path.style.transition = animation;
 
 			// Go!
 			path.style.strokeDashoffset = '0';
