@@ -1,5 +1,14 @@
 [
 	{
+		"ID": 15,
+		"year": 2026,
+		"type": "WRK",
+		"title": "Front Office Developer",
+		"org": "Morgan Stanley",
+		"tags": [],
+		"content": "Can't say, signed an NDA ¯\\_(ツ)_/¯"
+	},
+	{
 		"ID": 14,
 		"year": 2025,
 		"type": "EDU",
@@ -9,13 +18,22 @@
 		"content": "Passed the tutorial of my life. Where do I go from here?"
 	},
 	{
+		"ID": 20,
+		"year": 2025,
+		"type": "WRK",
+		"title": "Freelance Software Developer",
+		"org": "Posley Capital",
+		"tags": ["Python", "FastAPI", "ClickHouse", "OpenMetadata"],
+		"content": "Built a database backfiller from online APIs and a data integrity checker for a crypto market-data feed; integrated 200+ market-data endpoints with ingestion and normalization across heterogeneous sources; built automated data-quality checks for staleness, anomalies, and inconsistencies with OpenMetadata; refactored core processing for throughput and memory efficiency."
+	},
+	{
 		"ID": 13,
 		"year": 2025,
 		"type": "WRK",
 		"title": "Freelance Full-Stack Developer",
 		"org": "Turoid",
 		"tags": ["NextJS", "PostgreSQL", "Python"],
-		"content": "Co-developed a private wealth management platform for family offices using Next.js, PostgreSQL, and Python; shipped modules for structured product lifecycle management, RFQ formation/tracking, configurable fee schedules (management and retrocession), and digital asset management for cryptocurrencies and NFTs."
+		"content": "Co-developed a private wealth management platform for family offices using Next.js, PostgreSQL, and Python; main work was the structured product bookkeeping system for FCN/ELN, and shipped modules for structured product lifecycle management, RFQ formation/tracking, configurable fee schedules (management and retrocession), and digital asset management for cryptocurrencies and NFTs."
 	},
 	{
 		"ID": 12,
@@ -30,7 +48,7 @@
 		"ID": 11,
 		"year": 2024,
 		"type": "WRK",
-		"title": "Front Office Developer Intern",
+		"title": "Front Office Developer",
 		"org": "Pamalican Asset Management",
 		"tags": ["Python", "FastAPI", "PostgreSQL", "Bloomberg Terminal", "Refinitiv", "OpenAI SDK"],
 		"content": "Built a Generative AI–powered equity research report generation system integrating Bloomberg and Refinitiv via a robust ETL pipeline and PostgreSQL; cut report preparation time by ~50% and improved analytical accuracy. Architected and deployed a portfolio risk monitoring dashboard with automated data collection, risk indicator calculation, and interactive visualizations; accelerated risk identification and response. Developed a research report data lake with GAI summarization, processing 1,000+ broker reports per month and reducing research analysis time by ~80%."
@@ -49,9 +67,18 @@
 		"year": 2024,
 		"type": "WRK",
 		"title": "AI&Data Consulting Intern",
-		"org": "Deloitte Advisory Ltd.",
+		"org": "Deloitte Advisory (Hong Kong) Ltd.",
 		"tags": ["SvelteKit", "TypeScript"],
 		"content": "Hosted several public lectures on GenAI applications in a local university; Developed an enterprise data platform UI Demo for a local major bank; Assisted in building a pitch deck for a multi-national hospitality group."
+	},
+	{
+		"ID": 19,
+		"year": 2024,
+		"type": "EDU",
+		"title": "Dean's List",
+		"org": "The Chinese University of Hong Kong",
+		"tags": [],
+		"content": "Made the Dean's List for the 2024-25 academic year."
 	},
 	{
 		"ID": 8,
@@ -59,14 +86,14 @@
 		"type": "WRK",
 		"title": "Analyst Programmer Intern",
 		"org": "Hong Kong Monetary Authority",
-		"tags": ["VBA", "Bloomberg Terminal"],
+		"tags": ["VBA", "Bloomberg Terminal", "Python"],
 		"content": "Implemented an efficient automated risk assessment system for ingesting gigabytes of data; Conducted different financial analysis on different asset classes in APAC market."
 	},
 	{
 		"ID": 7,
 		"year": 2023,
 		"type": "EDU",
-		"title": "Bloomberg Market Concept",
+		"title": "Bloomberg Market Concepts",
 		"org": "Bloomberg L.P.",
 		"tags": ["Bloomberg Terminal"],
 		"content": "The program provides a comprehensive understanding of various financial concepts and the functioning of global financial markets. It also covers a wide range of topics, including economics, fixed income, equities, currencies, and commodities."
@@ -85,7 +112,7 @@
 		"year": 2023,
 		"type": "WRK",
 		"title": "Software Engineering Intern",
-		"org": "Hong Kong Exchange & Clearing Ltd.",
+		"org": "Hong Kong Exchanges and Clearing Ltd.",
 		"tags": ["Python", "Shell"],
 		"content": "Developed a server configuration report generator for HKEX Client; Developed a function menu along with several shell scripts for market system maintenance; Tested, enhanced and integrated a experimental log monitoring engine into existing market data systems."
 	},
@@ -97,6 +124,15 @@
 		"org": "Amazon Web Services",
 		"tags": ["AWS"],
 		"content": "Received training on AWS Technology; Hosted several talks on Web3 Topics."
+	},
+	{
+		"ID": 18,
+		"year": 2023,
+		"type": "ECA",
+		"title": "Quant Researcher",
+		"org": "CUHK Quant Trading Society",
+		"tags": [],
+		"content": "Researched pair-trading stock selection with the NSGA-II genetic algorithm."
 	},
 	{
 		"ID": 3,
@@ -117,12 +153,30 @@
 		"content": "Being the leader for the first time, I had fun and organized numerous events for sharing practical IT knowledge and the industry landscape."
 	},
 	{
+		"ID": 17,
+		"year": 2022,
+		"type": "EDU",
+		"title": "Lanson Exchange Scholarship",
+		"org": "The Chinese University of Hong Kong",
+		"tags": [],
+		"content": "Received the Lanson Exchange Scholarship for 2022-23, supporting my academic exchange at UNC Chapel Hill."
+	},
+	{
 		"ID": 1,
 		"year": 2020,
 		"type": "EDU",
 		"title": "The Beginning",
 		"org": "The Chinese University of Hong Kong",
 		"tags": [],
-		"content": "The start of my Computer Science journey, CUHK Computer Science graduating in 2025 Summer."
+		"content": "The start of my Computer Science journey, CUHK Computer Science, graduating in 2025."
+	},
+	{
+		"ID": 16,
+		"year": 2020,
+		"type": "EDU",
+		"title": "Dean's List",
+		"org": "The Chinese University of Hong Kong",
+		"tags": [],
+		"content": "Made the Dean's List for the 2020-21 academic year."
 	}
 ]
